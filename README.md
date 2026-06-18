@@ -59,16 +59,24 @@ chmod +x report_generator.sh
 #### Анализ файла с абсолютным путем:
 
 ```bash
-./report_generator.sh /home/user/Documents/report.txt
+./report_generator.sh /home/user/Documents/document.txt
 ```
 
 #### Анализ файла из Windows (в WSL):
 
 ```bash
-./report_generator.sh /mnt/c/Users/Username/Documents/file.txt
+./report_generator.sh /mnt/c/Users/Username/Documents/document.txt
 ```
+Где "C:" заменяется на "/mnt/c" и "\" заменяется на "/".
 
 ### Результат работы
+
+Введите в командную строку следующее для отображения результата:
+
+```bash
+cat report.txt
+```
+#### Отобразится следующее:
 
 ```bash
 ========================================
@@ -81,4 +89,11 @@ chmod +x report_generator.sh
 Количество слов    : 13
 Количество символов: 87
 ========================================
+```
+
+#### P.S.:
+Для открытия файла report.txt в проводнике ОС Windows с установленным WSL используйте следующую команду в cmd:
+
+```bash
+explorer.exe .
 ```
